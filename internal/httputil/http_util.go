@@ -82,6 +82,7 @@ func GetFipsCompliantTLSConfig() *tls.Config {
 			tls.TLS_RSA_WITH_AES_256_GCM_SHA384,
 		},
 		CurvePreferences: []tls.CurveID{
+			tls.SecP256r1MLKEM768,
 			tls.CurveP256,
 			tls.CurveP384,
 			tls.CurveP521,
